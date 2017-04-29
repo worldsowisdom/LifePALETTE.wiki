@@ -1,0 +1,1 @@
+LifePALETTE - The art program that also creates with YOU! - http://life.worldsowisdom.com/palette/
